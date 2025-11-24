@@ -9,3 +9,4 @@ eureka:
   client:
     register-with-eureka: false   # This is the server, not a client
     fetch-registry: false
+    should-unregister-on-shutdown: false
